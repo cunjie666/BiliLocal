@@ -2,6 +2,17 @@
 
 Windows 本地 B 站视频笔记工具。粘贴 BV 链接或使用浏览器扩展，优先提取可用字幕，缺少字幕时用 Paraformer 在本机转写中文音轨。支持时间戳、Markdown 笔记和树形导图。
 
+## 项目管理
+
+当前版本为 [v0.1.0](https://github.com/cunjie666/BiliLocal/tree/v0.1.0)。下一步先验证 [Windows 源码安装](https://github.com/cunjie666/BiliLocal/issues/1)，再推进 [v0.2.0 里程碑](https://github.com/cunjie666/BiliLocal/milestone/1) 中的自动标点和模型切换。
+
+| 要做的事 | 入口 |
+| --- | --- |
+| 使用软件、安装扩展 | [使用说明](使用说明.md) |
+| 提交需求、反馈问题 | [新建 Issue](https://github.com/cunjie666/BiliLocal/issues/new/choose) · [全部任务](https://github.com/cunjie666/BiliLocal/issues) |
+| 安排版本、查看优先级 | [路线图](ROADMAP.md) · [近期任务](TODO.md) · [变更记录](CHANGELOG.md) |
+| 在新聊天中接手项目 | [AI 开发约定](AGENTS.md) · [技术架构](ARCHITECTURE.md) · [开发与发布手册](DEVELOPMENT.md) |
+
 ## 从源码启动
 
 使用 Windows x64、Python 3.12 和系统自带的 curl。在项目根目录运行以下命令。
