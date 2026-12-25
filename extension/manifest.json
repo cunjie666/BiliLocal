@@ -1,0 +1,7 @@
+{
+ "manifest_version": 3, "version":"1.0.0", "name":"B站 · 本地笔记",
+ "description":"在视频页面打开本机转写和笔记工具",
+ "content_scripts":[{"matches":["https://www.bilibili.com/*"],"js":["button.js"]}],
+ "background":{"service_worker":"worker.js"},
+ "host_permissions":["https://api.bilibili.com/*","https://*.hdslb.com/*","https://*.bilibili.com/*"]
+}
